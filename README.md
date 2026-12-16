@@ -128,3 +128,8 @@ node test_docs.js
 ## Disclaimer
 
 This project is intended for educational and research exploration of LLM security concepts. It is not a production-ready security solution and should not be considered a guarantee against prompt injection attacks.
+
+## Technical Research Write-up
+
+[AI Researcher – Adversarial Systems Technical Write-up](docs/AI_Researcher_Adversarial_Systems_Writeup.pdf)
+
